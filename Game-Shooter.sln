@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34701.34
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Game-Shooter", "Game-Shooter\Game-Shooter.vcxproj", "{50A07CD6-E097-402D-B19D-8CA0913645E9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{50A07CD6-E097-402D-B19D-8CA0913645E9}.Debug|x64.ActiveCfg = Debug|x64
+		{50A07CD6-E097-402D-B19D-8CA0913645E9}.Debug|x64.Build.0 = Debug|x64
+		{50A07CD6-E097-402D-B19D-8CA0913645E9}.Debug|x86.ActiveCfg = Debug|Win32
+		{50A07CD6-E097-402D-B19D-8CA0913645E9}.Debug|x86.Build.0 = Debug|Win32
+		{50A07CD6-E097-402D-B19D-8CA0913645E9}.Release|x64.ActiveCfg = Release|x64
+		{50A07CD6-E097-402D-B19D-8CA0913645E9}.Release|x64.Build.0 = Release|x64
+		{50A07CD6-E097-402D-B19D-8CA0913645E9}.Release|x86.ActiveCfg = Release|Win32
+		{50A07CD6-E097-402D-B19D-8CA0913645E9}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4B1E8132-A9E2-4587-8486-750C3B4F9BDF}
+	EndGlobalSection
+EndGlobal
